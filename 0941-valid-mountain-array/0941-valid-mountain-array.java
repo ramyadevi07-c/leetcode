@@ -4,16 +4,15 @@ class Solution {
         if (n < 3) {
             return false;
         }
-        int i = 0;
-        while(i+1<n && arr[i]<arr[i+1]){
-            i++;
+        int l = 0;
+        while(l<n-1 && arr[l]<arr[l+1]){
+            l++;
         }
-        if(i==0 || i==n-1){
-            return false;
+        int r=n-1;
+        while(r>0 && arr[r]<arr[r-1]){
+            r--;
         }
-        while(i+1<n && arr[i]>arr[i+1]){
-            i++;
-        }
-        return i==n-1;
+        return l==r && l!=0 && r!=n-1;
+
     }
 }
