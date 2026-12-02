@@ -15,6 +15,7 @@ class Solution {
                 }
             }
         }
+                
         StringBuilder sb = new StringBuilder();
         for(char c:stk){
             sb.append(c);
