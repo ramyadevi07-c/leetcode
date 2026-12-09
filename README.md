@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/ramyadevi07-c/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0049-group-anagrams](https://github.com/ramyadevi07-c/leetcode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/ramyadevi07-c/leetcode/tree/master/0056-merge-intervals) |
+| [0066-plus-one](https://github.com/ramyadevi07-c/leetcode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/ramyadevi07-c/leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/ramyadevi07-c/leetcode/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/ramyadevi07-c/leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/ramyadevi07-c/leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/ramyadevi07-c/leetcode/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/ramyadevi07-c/leetcode/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/ramyadevi07-c/leetcode/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ramyadevi07-c/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0204-count-primes](https://github.com/ramyadevi07-c/leetcode/tree/master/0204-count-primes) |
 | [0415-add-strings](https://github.com/ramyadevi07-c/leetcode/tree/master/0415-add-strings) |
