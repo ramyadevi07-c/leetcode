@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/ramyadevi07-c/leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/ramyadevi07-c/leetcode/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/ramyadevi07-c/leetcode/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/ramyadevi07-c/leetcode/tree/master/0139-word-break) |
 | [0168-excel-sheet-column-title](https://github.com/ramyadevi07-c/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/ramyadevi07-c/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0257-binary-tree-paths](https://github.com/ramyadevi07-c/leetcode/tree/master/0257-binary-tree-paths) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/ramyadevi07-c/leetcode/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/ramyadevi07-c/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/ramyadevi07-c/leetcode/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/ramyadevi07-c/leetcode/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ramyadevi07-c/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/ramyadevi07-c/leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ramyadevi07-c/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/ramyadevi07-c/leetcode/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/ramyadevi07-c/leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/ramyadevi07-c/leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/ramyadevi07-c/leetcode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/ramyadevi07-c/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ramyadevi07-c/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/ramyadevi07-c/leetcode/tree/master/0217-contains-duplicate) |
@@ -394,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ramyadevi07-c/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0139-word-break](https://github.com/ramyadevi07-c/leetcode/tree/master/0139-word-break) |
 | [0300-longest-increasing-subsequence](https://github.com/ramyadevi07-c/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0845-longest-mountain-in-array](https://github.com/ramyadevi07-c/leetcode/tree/master/0845-longest-mountain-in-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/ramyadevi07-c/leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -425,4 +429,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/ramyadevi07-c/leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/ramyadevi07-c/leetcode/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/ramyadevi07-c/leetcode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/ramyadevi07-c/leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
