@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/ramyadevi07-c/leetcode/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/ramyadevi07-c/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/ramyadevi07-c/leetcode/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/ramyadevi07-c/leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ramyadevi07-c/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/ramyadevi07-c/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/ramyadevi07-c/leetcode/tree/master/0171-excel-sheet-column-number) |
@@ -403,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ramyadevi07-c/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0070-climbing-stairs](https://github.com/ramyadevi07-c/leetcode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/ramyadevi07-c/leetcode/tree/master/0139-word-break) |
 | [0300-longest-increasing-subsequence](https://github.com/ramyadevi07-c/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0845-longest-mountain-in-array](https://github.com/ramyadevi07-c/leetcode/tree/master/0845-longest-mountain-in-array) |
@@ -442,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/ramyadevi07-c/leetcode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/ramyadevi07-c/leetcode/tree/master/0139-word-break) |
 ## Brute-Force Search
 |  |
