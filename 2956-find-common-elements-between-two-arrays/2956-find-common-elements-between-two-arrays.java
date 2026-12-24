@@ -8,21 +8,18 @@ class Solution {
         for(int i=0;i<nums2.length;i++){
             set2.add(nums2[i]);
         }
-        int [] arr = new int[2];
-        int cnt = 0;
+        int cnt1 = 0;
         for(int i=0;i<nums1.length;i++){
             if(set2.contains(nums1[i])){
-                cnt++;
+                cnt1++;
             }
         }
-        arr[0]=cnt;
-        cnt = 0;
+        int cnt2 = 0;
         for(int i=0;i<nums2.length;i++){
             if(set1.contains(nums2[i])){
-                cnt++;
+                cnt2++;
             }
         }
-        arr[1]=cnt;
-        return arr;
+        return new int[]{cnt1,cnt2};
     }
 }
