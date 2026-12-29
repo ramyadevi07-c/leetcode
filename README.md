@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/ramyadevi07-c/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/ramyadevi07-c/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0204-count-primes](https://github.com/ramyadevi07-c/leetcode/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/ramyadevi07-c/leetcode/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/ramyadevi07-c/leetcode/tree/master/0415-add-strings) |
 | [0523-continuous-subarray-sum](https://github.com/ramyadevi07-c/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/ramyadevi07-c/leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -454,4 +455,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/ramyadevi07-c/leetcode/tree/master/0139-word-break) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ramyadevi07-c/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
